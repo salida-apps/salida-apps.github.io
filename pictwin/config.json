@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "reminder": {
+    "enabled": true,
+    "everyDays": 7,
+    "hour": 11,
+    "title": "PicTwin",
+    "text": "Time for a quick photo clean-up?"
+  }
+}
